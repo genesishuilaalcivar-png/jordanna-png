@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARIO BROS</title>
+    <link rel="stylesheet" href="Content/style.css">
+</head>
+
+<body>
+    <!-- Menú Principal -->
+    <div id="mainMenu" class="menu-screen">
+        <h1>MARIO BROS</h1>
+        <div class="menu-buttons">
+            <button id="startGame" class="menu-btn">INICIAR JUEGO</button>
+            <button id="continueGame" class="menu-btn" style="display:none;">CONTINUAR</button>
+            <button id="optionsBtn" class="menu-btn">OPCIONES</button>
+            <button id="exitGame" class="menu-btn">SALIR</button>
+        </div>
+        <div class="game-info">
+            <p>Tiempo: <span id="totalTime">00:00</span></p>
+            <p>Récord Monedas: <span id="bestCoins">0</span></p>
+        </div>
+    </div>
+
+    <!-- Menú de Opciones -->
+    <div id="optionsMenu" class="menu-screen" style="display:none;">
+        <h1>OPCIONES</h1>
+        <div class="menu-buttons">
+            <button id="toggleSound" class="menu-btn">SONIDO: ON</button>
+            <button id="toggleMusic" class="menu-btn">MÚSICA: ON</button>
+            <button id="backToMain" class="menu-btn">VOLVER</button>
+        </div>
+    </div>
+
+    <!-- Juego -->
+    <div id="gameContainer" style="display:none;">
+        <div id="game">
+            <div id="world"></div>
+            <div id="coinNumber" class="gauge">0</div>
+            <div id="coin" class="gaugeSprite"></div>
+            <div id="liveNumber" class="gauge">0</div>
+            <div id="live" class="gaugeSprite"></div>
+        </div>
+        <button id="pauseBtn" class="pause-btn">MENÚ</button>
+    </div>
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
+    <script src="Scripts/testlevels.js"></script>
+    <script src="Scripts/oop.js"></script>
+    <script src="Scripts/constants.js"></script>
+    <script src="Scripts/sound.js"></script>
+    <script src="Scripts/gamestate.js"></script>
+    <script src="Scripts/keys.js"></script>
+    <script src="Scripts/main.js"></script>
+    <script src="Scripts/simplemenu.js"></script>
+</body>
+
+</html>
